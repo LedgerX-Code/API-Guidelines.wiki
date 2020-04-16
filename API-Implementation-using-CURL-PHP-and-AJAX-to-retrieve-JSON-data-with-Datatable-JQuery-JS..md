@@ -23,7 +23,6 @@ Example : <br/>
 <br/>
 
 <b>Step 3 : JSON Data in CryptoEstate API</b><br/>
-```
 Here is the example data using **Token List**:
 ```
 {
