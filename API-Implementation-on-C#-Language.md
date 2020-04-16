@@ -72,7 +72,7 @@ static HttpClient client = new HttpClient();
 Get the URL path of the request you want to get. Sets the base URI for HTTP requests. Change the port number to the port used in the server app. Sets the Accept header to "application/json". 
 
 ```
-public async Task<ActionResult> VerifyToken(string path)
+public async Task<ActionResult> TokenList(string path)
 {
    // URL path
    path = "https://beta.requestAPIName.net/api/estate/token/list/se13260?userId=e8dc0879-3da0- 40e2-bba9-06f4b02da9b4&tokenId=197";
