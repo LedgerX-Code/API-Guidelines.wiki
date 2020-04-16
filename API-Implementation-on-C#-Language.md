@@ -18,7 +18,7 @@ Create a response model for each API functions. Make sure your response model pr
 ```
 
 <br/> We moved to the example model which is to let the code to call each data available in the blockchain.
-<br/> Here is the example model for Token List <br/>
+<br/> Here is the example model for **Token List** (function/API name) <br/>
 ```
 namespace UniDemo.Services.ResponseModel
 {
@@ -75,9 +75,9 @@ Get the URL path of the request you want to get. Sets the base URI for HTTP requ
 public async Task<ActionResult> VerifyToken(string path)
 {
    // URL path
-   path = "https://beta.requestAPIName.net/api/estate/token/verify/se13260?userId=e8dc0879-3da0- 40e2-bba9-06f4b02da9b4&tokenId=197";
+   path = "https://beta.requestAPIName.net/api/estate/token/list/se13260?userId=e8dc0879-3da0- 40e2-bba9-06f4b02da9b4&tokenId=197";
    // Update port # in the following line.
-   client.BaseAddress = new Uri("https://beta.cryptoestate.net");
+   client.BaseAddress = new Uri("https://beta.requestAPIName.net");
    client.DefaultRequestHeaders.Accept.Clear();
    client.DefaultRequestHeaders.Accept.Add(
    new MediaTypeWithQualityHeaderValue("application/json"));
