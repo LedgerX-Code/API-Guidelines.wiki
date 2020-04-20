@@ -3,7 +3,7 @@ The following guide uses Java as a programming language for API to interact with
 
 
 <b>Step 1 : JAVA Library </b><br/>
-To call the API URL, a Java library is needed before you can proceed to implementation of API in your code :
+To call the API URL, a Java library is needed before you can proceed with the implementation of API in your code :
 ```
 import java.net.HttpURLConnection;
 ```
