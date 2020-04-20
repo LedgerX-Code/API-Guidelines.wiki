@@ -3,12 +3,12 @@ The following guide uses CURL PHP and AJAX to retrieve JSON data with Datatable 
 
 
 <b>Step 1 : Install CORS extension on your browser </b><br/>
-Cross-Origin Resource Sharing (CORS) restricts HTTP and HTTPS requests made from scripts to resources in a different origin for security reasons, mainly to protect your user's data and prevent attacks that would compromise your app. When your application is being tested locally the error would appear:
+Cross-Origin Resource Sharing (CORS) restricts HTTP and HTTPS requests made from scripts to resources in a different origin for security reasons, mainly to protect your user's data and prevent attacks that would compromise your app. When your application is being tested locally, the following error will appear:
 <br/>
 > XMLHttpRequest cannot load https://api.example.com. No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'http://localhost:8100' is therefore not allowed access.
 <br/>
 
-You will be required to install a specific plugin that will allow CORS (Access-Control-Allow-Origin) in your browser so it will be easy for you to test and see the output of the data that available in API : [Chrome](https://chrome.google.com/webstore/detail/allow-cors-access-control/lhobafahddgcelffkeicbaginigeejlf?hl=en) | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/access-control-allow-origin/)
+You will be required to install a specific plugin that will allow CORS (Access-Control-Allow-Origin) in your browser so it will be easy for you to test and see the output of the data available in API : [Chrome](https://chrome.google.com/webstore/detail/allow-cors-access-control/lhobafahddgcelffkeicbaginigeejlf?hl=en) | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/access-control-allow-origin/)
 <br/>
 <br/>
 <b>Step 2 : Call The API In Your Code</b><br/>
