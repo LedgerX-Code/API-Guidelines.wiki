@@ -11,7 +11,7 @@ Create a response model for each API functions. Make sure your response model pr
         "external_url": null,
         "document": "QmZPShrf945DBuRwG9CF3d3bs81YaMrJkXF4H8ZzFSoriF",
         "tokenId": 197,
-        "imageUrl": "https://beta.cryptoestate.net/public/getImage/fb7851ae-7c31-4801-9239-9575013aa38e?hash=QmPaxdPdKhQKomMDqL5Bn88aEeSjVZQuGbKDGFD4Hu6jwF",
+        "imageUrl": "https://beta.requestAPIName.net/public/getImage/fb7851ae-7c31-4801-9239-9575013aa38e?hash=QmPaxdPdKhQKomMDqL5Bn88aEeSjVZQuGbKDGFD4Hu6jwF",
         "type": null
     }
 ```
