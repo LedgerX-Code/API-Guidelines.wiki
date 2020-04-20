@@ -16,7 +16,7 @@ Create a response model for each API functions. Make sure your response model pr
     }
 ```
 
-<br/> We moved to the example model which is to let the code to call each data available in the blockchain.For verify token : <br/>
+<br/> We move to the example which lets the code call each data available in the blockchain to verify the token: <br/>
 
 ```
 using Newtonsoft.Json;
@@ -60,7 +60,7 @@ namespace UniDemo.Services.ResponseModel
 ```
 
 <br/> <b>Step 2 : Service </b> <br/>
-First, use NuGet package manager to install the Web API Client Libraries package. Make sure all of the necessary libraries is added to your project.<br/>
+First, use NuGet package manager to install the Web API Client Libraries package. Make sure all of the necessary libraries are added to your project.<br/>
 ```
 using System;
 using System.Net;
@@ -73,7 +73,7 @@ using System.Threading.Tasks;
 ```
 static HttpClient client = new HttpClient();
 ```
-Get the URL path of the request you want to get. Sets the base URI for HTTP requests. Change the port number to the port used in the server app. Sets the Accept header to "application/json". 
+Get the URL path of the request you want to get. Set the base URI for HTTP requests. Change the port number to the port used in the server app. Set the Accept header to "application/json". 
 
 ```
 public async Task<ActionResult> VerifyToken(string path)
@@ -95,4 +95,4 @@ public async Task<ActionResult> VerifyToken(string path)
     return View(model);
 }
 ```
-The GetAsync method sends the HTTP GET request. When the method completes, it returns an HttpResponseMessage that contains the HTTP response. Assign the HTTP response to your response model. That’s it! now you can call the Api from your controller. For more detailed info please visit: https://docs.microsoft.com/en-us/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client 
+The GetAsync method sends the HTTP GET request. When the method completes, it returns an HttpResponseMessage that contains the HTTP response. Assign the HTTP response to your response model. That’s it! Now you can call the API from your controller. For more detailed info please visit: https://docs.microsoft.com/en-us/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client 
