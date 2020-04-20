@@ -1,4 +1,4 @@
-The following guide uses Python as a programming language for API to interact with your project. 
+The following guide uses Python as a programming language for the API to interact with your project. 
 (This project is tested locally) The following steps are as explained below.
 
 
